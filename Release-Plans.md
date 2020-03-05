@@ -28,3 +28,6 @@
     - Making draft answers
     - Making draft comments
     - Changing user's profile images
+    - Searching posts
+        - by Hero's hands
+        - by Hero's position
