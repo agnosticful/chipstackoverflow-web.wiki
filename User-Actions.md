@@ -82,7 +82,7 @@
     - Number of players
     - Small blind size (in BB)
     - Big blind size
-    - Anti size (in BB)
+    - Anti size (in BB) (Optional)
     - If it was cash game or tournament
     - Which position the hero was
     - The hero's hand
@@ -94,12 +94,9 @@
       - The player who did
       - Action type (check/call, bet/raise, fold)
       - Bet size (in BB)
-    - Community cards at flop
-      - Needn't to be set if the game finished up at preflop
-    - Community cards at turn
-      - Needn't to be set if the game finished up before turn
-    - Community cards at river
-      - Needn't to be set if the game finished up before river
+    - Community cards at flop (Optional if the game finished up at preflop)
+    - Community cards at turn (Optional if the game finished up before turn)
+    - Community cards at river (Optional if the game finished up before river)
 - Can submit by clicking a button
   - All fields need to be validated
     - Cannot click the button if there's anything invalid
