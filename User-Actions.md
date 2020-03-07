@@ -37,18 +37,6 @@
 
 
 # Seeing an answer
-- Any users
-    - Can see
-    - The post title
-    - The post body
-    - The game situation for the post
-    - Who posted it
-    - When it was posted
-    - The answers
-- Signed-in users
-    - Can do
-        - [Creating a new comment to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-comment-to-an-answer)
-        - [Putting a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
 
 
 # Creating a new answer to a post
@@ -56,6 +44,7 @@
 
 
 # Seeing a comment
+
 - Any user can see
     - The text-based body
     - Who posted it
@@ -69,6 +58,13 @@
 
 # Creating a new comment to an answer
 
+- Only allowed for signed-in users
+- Users can see
+    - Inputted text-based body
+    - The user itself (it's gonna be who posts the comment)
+    - Which answer the user is going to create a comment
+- Users can do
+    - Submit by clicking a button
 
 # Putting a like or dislike to an answer
 
