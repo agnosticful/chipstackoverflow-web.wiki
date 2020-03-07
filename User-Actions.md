@@ -123,7 +123,9 @@
   - The user itself (it's gonna be who posts the comment)
   - Which answer the user is going to create a comment
 - Users can do
-  - Submit by clicking a button
+  - Submitting it by clicking a button
+    - The button will be loading state while submission
+    - The submitted comment will be seamlessly shown then
 
 # Putting a like or dislike to an answer
 
