@@ -1,4 +1,4 @@
-# User sign-up, sign-in and sign-out
+# User sign-up, sign-in, and sign-out
 
 
 # Seeing a list of posts
@@ -43,7 +43,7 @@
         - Yes
             - Delete
         - No
-            - Back to Seeing Post
+            - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#seeing-a-post)
 
 
 # Seeing a comment
