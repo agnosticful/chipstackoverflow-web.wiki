@@ -2,7 +2,7 @@
 
 - with a Google account
 - A dialog window pops up after clicking sign-in buttons
-    - Sign-in buttons are loading state while the dialog window shows up
+  - Sign-in buttons are loading state while the dialog window shows up
 - Seamlessly move to signed-in state
 
 # Signing in
@@ -16,113 +16,116 @@
 - Seamlessly move to signed-out state
 
 # Seeing a list of posts
+
 - All users
-    - Can do
-        - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+  - Can do
+    - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 
 # Seeing a post
 
 - Any users
-    - Can see
-        - The post title
-        - The post body
-        - The game situation for the post
-        - Who posted it
-        - When it was posted
-        - [The answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#seeing-answers)
+  - Can see
+    - The post title
+    - The post body
+    - The game situation for the post
+    - Who posted it
+    - When it was posted
+    - [The answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#seeing-answers)
 - Signed-in users
-    - If the user isn't who posted
-        - Can do
-            - [Creating new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
+  - If the user isn't who posted
+    - Can do
+      - [Creating new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
 
 # Creating a new post
-- Signed-in users
-    - Fill the form
-    - Post
-        - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
-    - Cancel
-        - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
+- Signed-in users
+  - Fill the form
+  - Post
+    - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
+  - Cancel
+    - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing an answer
 
 - Any users
-    - Can see
-    - The answer
-    - Who answered it
-    - When it was answered
+  - Can see
+  - The answer
+  - Who answered it
+  - When it was answered
 - Signed-in users
-    - Can do
-        - [Creating a new comment to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-comment-to-an-answer)
-        - [Putting a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
+  - Can do
+    - [Creating a new comment to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-comment-to-an-answer)
+    - [Putting a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
 
 # Creating a new answer to a post
+
 - Signed-in users
-    - Can do
-        - Fill the answer
-        - Answer
-            - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
-        - Cancel
-            - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+  - Can do
+    - Fill the answer
+    - Answer
+      - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+    - Cancel
+      - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 
 # Seeing a comment
+
 - Any user can see
-    - The text-based body
-    - Who posted it
-    - When it's posted
-    - Number of likes
-    - Number of dislikes
+  - The text-based body
+  - Who posted it
+  - When it's posted
+  - Number of likes
+  - Number of dislikes
 - Signed-in user can do
-    - [Creating a new comment to the answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-a-new-comment-to-an-answer)
-    - [Putting a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
-    - [Removing a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
+  - [Creating a new comment to the answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-a-new-comment-to-an-answer)
+  - [Putting a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
+  - [Removing a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
 
 # Creating a new comment to an answer
 
 - Only allowed for signed-in users
 - Users can see
-    - Inputted text-based body
-    - The user itself (it's gonna be who posts the comment)
-    - Which answer the user is going to create a comment
+  - Inputted text-based body
+  - The user itself (it's gonna be who posts the comment)
+  - Which answer the user is going to create a comment
 - Users can do
-    - Submit by clicking a button
+  - Submit by clicking a button
 
 # Putting a like or dislike to an answer
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
-    - If the user have liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#removing-like-or-dislike-from-answers) instead
+  - If the user have liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#removing-like-or-dislike-from-answers) instead
 - The user can see
-   - Which answer it's going to put a like or dislike
+  - Which answer it's going to put a like or dislike
 
 # Putting a like or dislike to a comment
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
-    - If the user have liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-comments) instead
+  - If the user have liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-comments) instead
 - The user can see
-   - Which comment it's going to put a like or dislike
+  - Which comment it's going to put a like or dislike
 
 # Removing a like or dislike from an answer
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
-    - If the user have liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-answers) instead
+  - If the user have liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-answers) instead
 - The user can see
-   - Which answer it's going to remove a like or dislike
+  - Which answer it's going to remove a like or dislike
 
 # Removing a like or dislike from a comment
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
-    - If the user have liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-comments) instead
+  - If the user have liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-comments) instead
 - The user can see
-   - Which comment it's going to remove a like or dislike
+  - Which comment it's going to remove a like or dislike
 
 # Changing user's name
 
 - Only allowed for signed-in users
 - Users can see
-    - Previous (currently set) name
-    - Inputted name (gonna be new one)
+  - Previous (currently set) name
+  - Inputted name (gonna be new one)
 - Submitted by clicking a button
