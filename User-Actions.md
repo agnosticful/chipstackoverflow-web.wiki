@@ -35,12 +35,6 @@
 
 # Creating a new post
 
-- Signed-in users
-    - Fill the form
-    - Post
-        - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
-    - Cancel
-        - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing an answer
 
@@ -51,6 +45,16 @@
 
 # Seeing a comment
 
+- Any user can see
+    - The text-based body
+    - Who posted it
+    - When it's posted
+    - Number of likes
+    - Number of dislikes
+- Signed-in user can do
+    - [Creating a new comment to the answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-a-new-comment-to-an-answer)
+    - [Putting a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
+    - [Removing a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
 
 # Creating a new comment to an answer
 
