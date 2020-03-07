@@ -37,6 +37,12 @@
 - The items are sorted by total number of likes on answers and comments
 - Any user
   - Can see
+    - Title
+    - The hero's hand
+    - The hero's position
+    - Which street the game ended
+    - Number of likes
+    - The date of last answer or comment ("last update")
 - Signed-in users
   - Can go to [seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
   - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
