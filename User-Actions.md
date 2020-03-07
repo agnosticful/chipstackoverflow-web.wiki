@@ -19,12 +19,12 @@
 
 # Seeing a list of recent posts
 - The items are sorted by the date of submission in descending order
-- Any users
+- Any user
   - Can see
-    - title
+    - Title
     - The hero's hand
-    - submition date
-    - pot-sized
+    - Submition date
+    - Pot size
 - Signed-in users
   - Can do
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
