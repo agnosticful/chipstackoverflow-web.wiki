@@ -25,7 +25,7 @@
     - Title
     - The hero's hand
     - The date of submission
-    - Pot size
+    - Total pot size
   - Can [pick one to see detail](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 - Signed-in users
   - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
@@ -42,6 +42,7 @@
       - Title
       - The hero's hand
       - The hero's position
+      - Total pot size
       - Which street the game ended (preflop, flop, turn, river or showdown)
       - Number of answers and comments
       - Number of likes
