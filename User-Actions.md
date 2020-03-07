@@ -69,11 +69,9 @@
     - Going to [find other posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 - Signed-in users
   - If the user isn't who posted
-    - Can do
-
-      - [Creating new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
+    - Can [create new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
 - Signed-out users
-  - Can do [signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up) to [create new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
+  - Can [sign up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up) to [create new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
 
 # Creating a new post
 
