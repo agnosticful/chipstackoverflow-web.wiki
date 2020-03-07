@@ -46,6 +46,7 @@
       - The hero's hand
       - The hero's position
       - Which street the game ended (preflop, flop, turn, river or show-down)
+      - Number of answers and comments
       - Number of likes
       - The date of last answer or comment ("last update")
 - Signed-in users
