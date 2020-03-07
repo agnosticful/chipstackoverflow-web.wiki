@@ -31,3 +31,4 @@
     - Searching posts
         - by Hero's hands
         - by Hero's position
+    - Seeing a list of my posts
