@@ -6,7 +6,7 @@
 
 # Signing in
 
-- Exactly same way with [signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up)
+- Exactly the same way with [signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up)
 
 # Signing out
 
