@@ -6,6 +6,18 @@
 
 # Seeing posts
 
+- Any users
+    - Can see
+        - The post title
+        - The post body
+        - The game situation for the post
+        - Who posted it
+        - When it was posted
+        - [The answers]()
+- Signed-in users
+    - If the user isn't who posted
+        - Can do
+            - Creating new answers to posts 
 
 # Creating new posts
 
