@@ -43,25 +43,10 @@
 
 
 
-# Deleting an answer
-- The user who created the answer
-    - Open dialog if the user is sure that he wants to delete the answer.
-        - Yes
-            - Delete
-        - No
-            - Back to Seeing Post
-
-
 # Seeing a comment
 
 
 # Creating a new comment to an answer
-
-
-# Editing a comment
-
-
-# Deleting a comment
 
 
 # Putting a like or dislike to an answer
