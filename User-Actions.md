@@ -46,7 +46,7 @@
       - Which street the game ended (preflop, flop, turn, river or showdown)
       - Number of answers and comments
       - Number of likes
-      - The date of last answer or comment ("last update")
+      - The date of last answer, comment or post's submission ("last update")
 - Signed-in users
   - Can go to [seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
   - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
