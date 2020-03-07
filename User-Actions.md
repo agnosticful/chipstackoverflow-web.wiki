@@ -38,6 +38,12 @@
 
 
 # Deleting answers
+- The user who created the answer
+    - Open dialog if the user is sure that he wants to delete the answer.
+        - Yes
+            - Delete
+        - No
+            - Back to Seeing Post
 
 
 # Seeing comments
