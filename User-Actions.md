@@ -57,8 +57,13 @@
         - [Putting a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
 
 # Creating a new answer to a post
-
-
+- Signed-in users
+    - Can do
+        - Fill the answer
+        - Answer
+            - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+        - Cancel
+            - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 
 # Seeing a comment
 - Any user can see
