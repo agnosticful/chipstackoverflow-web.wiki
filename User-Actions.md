@@ -16,7 +16,6 @@
 - by clicking a button
 - Seamlessly move to signed-out state
 
-
 # Seeing a list of recent posts
 
 - The items are sorted by the date of submission in descending order
@@ -71,8 +70,8 @@
 - Signed-in users
   - If the user isn't who posted
     - Can do
+
       - [Creating new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
-      
 - Signed-out users
   - Can do [signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up) to [create new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
 
