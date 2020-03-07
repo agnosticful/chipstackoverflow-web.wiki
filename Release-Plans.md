@@ -33,3 +33,4 @@
         - by Hero's position
     - Seeing a list of my posts
     - 大会などであったハンドをみんなで議論する？
+    - seeing post で similar post を見れるようにする
