@@ -1,10 +1,10 @@
 # User sign-up, sign-in and sign-out
 
 
-# Listing up recent 5 or 10 posts
+# Seeing a list of posts
 
 
-# Seeing posts
+# Seeing a post
 
 - Any users
     - Can see
@@ -19,25 +19,25 @@
         - Can do
             - [Creating new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
 
-# Creating new posts
+# Creating a new post
 
 
-# Editing posts
+# Editing a post
 
 
-# Deleting posts
+# Deleting a post
 
 
-# Seeing answers
+# Seeing an answer
 
 
-# Creating new answers to posts
+# Creating a new answer to a post
 
 
-# Editing answers
+# Editing an answer
 
 
-# Deleting answers
+# Deleting an answer
 - The user who created the answer
     - Open dialog if the user is sure that he wants to delete the answer.
         - Yes
@@ -46,19 +46,19 @@
             - Back to Seeing Post
 
 
-# Seeing comments
+# Seeing a comment
 
 
-# Creating new comments to answers
+# Creating a new comment to an answer
 
 
-# Editing comments
+# Editing a comment
 
 
-# Deleting comments
+# Deleting a comment
 
 
-# Putting like or dislike to answers
+# Putting a like or dislike to an answer
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
@@ -66,7 +66,7 @@
 - The user can see
    - Which answer it's going to put a like or dislike
 
-# Putting like or dislike to comments
+# Putting a like or dislike to a comment
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
@@ -74,7 +74,7 @@
 - The user can see
    - Which comment it's going to put a like or dislike
 
-# Removing like or dislike from answers
+# Removing a like or dislike from an answer
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
@@ -82,8 +82,7 @@
 - The user can see
    - Which answer it's going to remove a like or dislike
 
-# Removing like or dislike from comments
-
+# Removing a like or dislike from a comment
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
