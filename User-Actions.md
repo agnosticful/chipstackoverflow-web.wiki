@@ -49,12 +49,35 @@
 
 # Creating a new post
 
-- Signed-in users
-  - Fill the form
-  - Post
-    - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
-  - Cancel
-    - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
+- Can do
+  - Setting title
+  - Inputting what to ask
+  - Filling out to describe about the game situation
+    - Number of players
+    - Small blind size
+    - Big blind size
+    - Anti size
+    - If it was cash game or tournament
+    - Which position the hero was
+    - The hero's hand
+    - Players' actions
+      - at Preflop
+      - at Flop
+      - at Turn
+      - at River
+    - Community cards at flop
+      - Needn't to be set if the game finished up at preflop
+    - Community cards at turn
+      - Needn't to be set if the game finished up before turn
+    - Community cards at river
+      - Needn't to be set if the game finished up before river
+  - Submiting by clicking a button
+    - All fields need to be validated
+      - Cannot click the button if there's anything invalid
+    - Going to loading state until finishing submission
+      - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
+  - Canceling by clicking a button
+    - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing an answer
 
