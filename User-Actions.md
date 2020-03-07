@@ -3,12 +3,17 @@
 - with a Google account
 - A dialog window pops up after clicking sign-in buttons
     - Sign-in buttons are loading state while the dialog window shows up
+- Seamlessly move to signed-in state
 
 # Signing in
 
 - Exactly the same way with [signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up)
+- Users don't need to care if it's signing up or in
 
 # Signing out
+
+- by clicking a button
+- Seamlessly move to signed-out state
 
 # Seeing a list of posts
 
@@ -52,7 +57,7 @@
         - Yes
             - Delete
         - No
-            - Back to [Seeing Post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+            - Back to Seeing Post
 
 
 # Seeing a comment
