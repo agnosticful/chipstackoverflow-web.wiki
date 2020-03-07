@@ -18,16 +18,15 @@
 
 # Seeing a list of posts
 
-
-- Not signed-in users
-  - Can do
-    - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
-    - Go to [Signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up)
-    - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
 - Signed-in users
   - Can do
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
     - [Sign out](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-out)
+- Signed-out users
+  - Can do
+    - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+    - Go to [Signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up)
+    - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
 
 # Seeing a post
 
