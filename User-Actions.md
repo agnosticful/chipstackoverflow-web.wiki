@@ -58,11 +58,15 @@
 - Allowed as long as the user doesn't have like or dislike on it
     - If the user have liked or disliked, this action is gonna be [removing like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#removing-like-or-dislike-from-answers) instead
 - The user can see
-   - What answer it's going to put a like or dislike
+   - Which answer it's going to put a like or dislike
 
 # Putting like or dislike to comments
 
-
+- Only allowed for signed-in users
+- Allowed as long as the user doesn't have like or dislike on it
+    - If the user have liked or disliked, this action is gonna be [removing like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-comments) instead
+- The user can see
+   - Which comment it's going to put a like or dislike
 
 # Removing like or dislike from answers
 
