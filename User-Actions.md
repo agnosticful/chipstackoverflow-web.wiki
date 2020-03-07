@@ -36,19 +36,11 @@
 # Creating a new post
 
 
-# Editing a post
-
-
-# Deleting a post
-
-
 # Seeing an answer
 
 
 # Creating a new answer to a post
 
-
-# Editing an answer
 
 
 # Deleting an answer
