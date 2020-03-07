@@ -13,11 +13,11 @@
         - The game situation for the post
         - Who posted it
         - When it was posted
-        - [The answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#seeing-answers)
+        - [The answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#seeing-answers)
 - Signed-in users
     - If the user isn't who posted
         - Can do
-            - [Creating new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#creating-new-answers-to-posts)
+            - [Creating new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
 
 # Creating new posts
 
