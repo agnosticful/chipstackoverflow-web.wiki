@@ -18,6 +18,7 @@
 
 
 # Seeing a list of recent posts
+
 - The items are sorted by the date of submission in descending order
 - Any user
   - Can see
@@ -35,6 +36,7 @@
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
     - Go to [Signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up)
     - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
+- 10 items to show (no-pagination)
 
 # Seeing a list of popular posts
 
@@ -57,6 +59,7 @@
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
     - Go to [Signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up)
     - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
+- 10 items to show (no-pagination)
 
 # Seeing a post
 
