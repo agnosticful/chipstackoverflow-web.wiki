@@ -79,9 +79,9 @@
   - What to ask
   - The game situation
     - Number of players
-    - Small blind size
+    - Small blind size (in BB)
     - Big blind size
-    - Anti size
+    - Anti size (in BB)
     - If it was cash game or tournament
     - Which position the hero was
     - The hero's hand
@@ -90,6 +90,8 @@
       - at Flop
       - at Turn
       - at River
+      - Action type (check/call, bet/raise, fold)
+      - Bet size (in BB)
     - Community cards at flop
       - Needn't to be set if the game finished up at preflop
     - Community cards at turn
