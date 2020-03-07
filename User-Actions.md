@@ -22,12 +22,12 @@
   - Can do
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
     - [Sign out](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-out)
+    - [Creating a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
 - Signed-out users
   - Can do
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
     - Go to [Signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up)
     - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
-
 # Seeing a post
 
 - Any user
