@@ -90,6 +90,7 @@
       - at Flop
       - at Turn
       - at River
+      - The player who did
       - Action type (check/call, bet/raise, fold)
       - Bet size (in BB)
     - Community cards at flop
