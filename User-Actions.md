@@ -17,7 +17,7 @@
 - Signed-in users
     - If the user isn't who posted
         - Can do
-            - [Creating new answers to the posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#creating-new-answers-to-posts)
+            - [Creating new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#creating-new-answers-to-posts)
 
 # Creating new posts
 
