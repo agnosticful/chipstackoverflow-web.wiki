@@ -24,7 +24,7 @@
 
 # Seeing a post
 
-- Any users
+- Any user
   - Can see
     - The post title
     - The post body
@@ -50,7 +50,7 @@
 
 # Seeing an answer
 
-- Any users
+- Any user
   - Can see
   - The answer
   - Who answered it
