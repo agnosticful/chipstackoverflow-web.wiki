@@ -32,3 +32,4 @@
         - by Hero's hands
         - by Hero's position
     - Seeing a list of my posts
+    - 大会などであったハンドをみんなで議論する？
