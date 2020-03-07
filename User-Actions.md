@@ -52,7 +52,7 @@
         - Yes
             - Delete
         - No
-            - Back to Seeing Post
+            - Back to [Seeing Post]https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post
 
 
 # Seeing a comment
