@@ -17,7 +17,8 @@
 - Seamlessly move to signed-out state
 
 
-# Seeing a list of posts (sorted by the date of submition)
+# Seeing a list of recent posts
+- The items are sorted by the date of submission in descending order
 - Any users
   - Can see
 - Signed-in users
@@ -31,7 +32,8 @@
     - Go to [Signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up)
     - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
 
-# Seeing a list of posts (sorted by descending order of sum of like )
+# Seeing a list of popular posts
+- The items are sorted by total number of likes on answers and comments
 - Any users
   - Can see
 - Signed-in users
