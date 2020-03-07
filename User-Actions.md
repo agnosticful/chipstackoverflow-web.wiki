@@ -1,5 +1,10 @@
-# User sign-up, sign-in, and sign-out
+# User sign-up, sign-in and sign-out
 
+# Signing up
+
+- with Google accounts
+- A dialog window pops up after clicking sign-in buttons
+    - Sign-in buttons are loading state while the dialog window shows up
 
 # Seeing a list of posts
 
@@ -43,7 +48,7 @@
         - Yes
             - Delete
         - No
-            - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#seeing-a-post)
+            - Back to Seeing Post
 
 
 # Seeing a comment
