@@ -1,10 +1,12 @@
-# User sign-up, sign-in and sign-out
-
 # Signing up
 
 - with Google accounts
 - A dialog window pops up after clicking sign-in buttons
     - Sign-in buttons are loading state while the dialog window shows up
+
+# Signing in
+
+# Signing out
 
 # Seeing a list of posts
 
