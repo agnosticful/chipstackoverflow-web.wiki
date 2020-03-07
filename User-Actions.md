@@ -24,17 +24,13 @@
   - Can see
     - Title
     - The hero's hand
-    - Submition date
+    - The date of submission
     - Pot size
+  - Can [pick one to see detail](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 - Signed-in users
-  - Can do
-    - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
-    - [Creating a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
+  - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
 - Signed-out users
-  - Can do
-    - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
-    - Go to [Signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up)
-    - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
+  - Can [sign up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in) to create a new post
 - 10 items to show (no-pagination)
 
 # Seeing a list of popular posts
