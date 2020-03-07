@@ -65,8 +65,7 @@
     - The game situation for the post
     - Who posted it
     - When it was posted
-    - [The answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#seeing-answers)
-    - Going to [find other posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
+    - [Answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#seeing-answers)
 - Signed-in users
   - If the user isn't who posted
     - Can [create new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
