@@ -1,10 +1,12 @@
 # Signing up
 
-- with Google accounts
+- with a Google account
 - A dialog window pops up after clicking sign-in buttons
     - Sign-in buttons are loading state while the dialog window shows up
 
 # Signing in
+
+- Exactly same way with [signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up)
 
 # Signing out
 
@@ -69,7 +71,7 @@
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
-    - If the user have liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-answers) instead
+    - If the user have liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#removing-like-or-dislike-from-answers) instead
 - The user can see
    - Which answer it's going to put a like or dislike
 
