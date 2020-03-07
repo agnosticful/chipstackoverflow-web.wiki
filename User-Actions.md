@@ -115,3 +115,9 @@
    - Which comment it's going to remove a like or dislike
 
 # Changing user's name
+
+- Only allowed for signed-in users
+- Users can see
+    - Previous (currently set) name
+    - Inputted name (gonna be new one)
+- Submitted by clicking a button
