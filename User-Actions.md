@@ -49,6 +49,7 @@
 
 # Creating a new post
 
+- Only allowed for signed-in users
 - Can do
   - Setting title
   - Inputting what to ask
