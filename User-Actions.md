@@ -88,9 +88,8 @@
   - Who answered it
   - When it was answered
 - Signed-in users
-  - Can do
-    - [Creating a new comment to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-comment-to-an-answer)
-    - [Putting a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
+  - Can [create a new comment to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-comment-to-an-answer)
+  - Can [put a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
 
 # Creating a new answer to a post
 
@@ -110,10 +109,10 @@
   - When it's posted
   - Number of likes
   - Number of dislikes
-- Signed-in user can do
-  - [Creating a new comment to the answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-a-new-comment-to-an-answer)
-  - [Putting a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
-  - [Removing a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
+- Signed-in user
+  - Can [create a new comment to the answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-a-new-comment-to-an-answer)
+  - Can [put a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
+  - Can [remove a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
 
 # Creating a new comment to an answer
 
@@ -122,10 +121,9 @@
   - Inputted text-based body
   - The user itself (it's gonna be who posts the comment)
   - Which answer the user is going to create a comment
-- Users can do
-  - Submitting it by clicking a button
-    - The button will be loading state while submission
-    - The submitted comment will be seamlessly shown then
+- Users can submit by clicking a button
+  - The button will be loading state while submission
+  - The submitted comment will be seamlessly shown then
 
 # Putting a like or dislike to an answer
 
