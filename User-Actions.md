@@ -3,6 +3,7 @@
 - with a Google account
 - A dialog window pops up after clicking sign-in buttons
   - Sign-in buttons are loading state while the dialog window shows up
+  - Call to action is "Sign up to do bla bla bla" ?
 - Seamlessly move to signed-in state
 
 # Signing in
