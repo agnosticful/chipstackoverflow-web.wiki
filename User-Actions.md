@@ -33,14 +33,13 @@
     - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
 
 # Seeing a list of popular posts
+
 - The items are sorted by total number of likes on answers and comments
-- Any users
+- Any user
   - Can see
 - Signed-in users
-  - Can do
-    - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
-    - [Sign out](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-out)
-    - [Creating a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
+  - Can go to [seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+  - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
 - Signed-out users
   - Can do
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
