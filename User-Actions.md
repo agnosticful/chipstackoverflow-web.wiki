@@ -67,10 +67,10 @@
 # Creating a new post
 
 - Only allowed for signed-in users
-- Can do
-  - Setting title
-  - Inputting what to ask
-  - Filling out to describe about the game situation
+- Can fill out
+  - Title
+  - What to ask
+  - The game situation
     - Number of players
     - Small blind size
     - Big blind size
@@ -89,13 +89,13 @@
       - Needn't to be set if the game finished up before turn
     - Community cards at river
       - Needn't to be set if the game finished up before river
-  - Submiting by clicking a button
-    - All fields need to be validated
-      - Cannot click the button if there's anything invalid
-    - Going to loading state until finishing submission
-      - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
-  - Canceling by clicking a button
-    - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
+- Can submit by clicking a button
+  - All fields need to be validated
+    - Cannot click the button if there's anything invalid
+  - Going to loading state until finishing submission
+    - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
+- Can cancel by clicking a button
+  - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing an answer
 
