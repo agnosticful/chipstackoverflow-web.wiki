@@ -38,7 +38,9 @@
 # Creating a new post
 
 
+
 # Seeing an answer
+
 - Any users
     - Can see
     - The answer
@@ -48,7 +50,6 @@
     - Can do
         - [Creating a new comment to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-comment-to-an-answer)
         - [Putting a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
-
 
 # Creating a new answer to a post
 
