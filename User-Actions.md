@@ -35,6 +35,12 @@
 
 # Creating a new post
 
+- Signed-in users
+    - Fill the form
+    - Post
+        - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
+    - Cancel
+        - Back to [Seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing an answer
 
