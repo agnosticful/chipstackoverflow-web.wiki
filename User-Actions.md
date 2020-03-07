@@ -16,7 +16,9 @@
 - Seamlessly move to signed-out state
 
 # Seeing a list of posts
-
+- All users
+    - Can do
+        - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 
 # Seeing a post
 
