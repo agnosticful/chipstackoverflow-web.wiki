@@ -116,16 +116,16 @@
 # Creating a new answer to a post
 
 - Signed-in users
-  - Can do
-    - Fill the answer
-      - Answer
-    - Can submit by clicking a button
-      - All fields need to be validated
-      - Cannot click the button if there's anything invalid
-      - Going to loading state until finishing submission
-      - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
-    - Can cancel by clicking a button
-      - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
+  - Can see
+    - Inputted text-based body
+    - The user itself (it's gonna be who posts the comment)
+  - Can submit by clicking a button
+    - All fields need to be validated
+    - Cannot click the button if there's anything invalid
+    - Going to loading state until finishing submission
+    - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
+  - Can cancel by clicking a button
+    - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing a comment
 
