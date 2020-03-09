@@ -130,7 +130,7 @@
 # Seeing a comment
 
 - Any user
-  - can see
+  - Can see
     - The text-based body
     - Who posted it
     - When it's posted
@@ -141,10 +141,10 @@
   - Can [put a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
   - Can [remove a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
 
-# Creating a new comment to an answer
+# Signed-in users
 
-- Only allowed for signed-in users
-  - Users can see
+- Signed-in users
+  - Can see
     - Inputted text-based body
     - The user itself (it's gonna be who posts the comment)
     - Which answer the user is going to create a comment
@@ -154,40 +154,40 @@
 
 # Putting a like or dislike to an answer
 
-- Only allowed for signed-in users
-- Allowed as long as the user doesn't have like or dislike on it
-  - If the user has liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-answers) instead
-- The user can see
-  - Which answer it's going to put a like or dislike
+- Signed-in users
+  - Allowed as long as the user doesn't have like or dislike on it
+    - If the user has liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-answers) instead
+  - The user can see
+    - Which answer it's going to put a like or dislike
 
 # Putting a like or dislike to a comment
 
-- Only allowed for signed-in users
-- Allowed as long as the user doesn't have like or dislike on it
-  - If the user has liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-comments) instead
-- The user can see
-  - Which comment it's going to put a like or dislike
+- Signed-in users
+  - Allowed as long as the user doesn't have like or dislike on it
+    - If the user has liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-comments) instead
+  - The user can see
+    - Which comment it's going to put a like or dislike
 
 # Removing a like or dislike from an answer
 
-- Only allowed for signed-in users
-- Allowed as long as the user doesn't have like or dislike on it
-  - If the user have liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-answers) instead
-- The user can see
-  - Which answer it's going to remove a like or dislike
+- Signed-in users
+  - Allowed as long as the user doesn't have like or dislike on it
+    - If the user have liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-answers) instead
+  - Can see
+    - Which answer it's going to remove a like or dislike
 
 # Removing a like or dislike from a comment
 
-- Only allowed for signed-in users
-- Allowed as long as the user doesn't have like or dislike on it
-  - If the user has liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-comments) instead
-- The user can see
-  - Which comment it's going to remove a like or dislike
+- Signed-in users
+  - Allowed as long as the user doesn't have like or dislike on it
+    - If the user has liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-comments) instead
+  - Can see
+    - Which comment it's going to remove a like or dislike
 
 # Changing a user's name
 
-- Only allowed for signed-in users
-- Users can see
-  - Previous (currently set) name
-  - Inputted name (gonna be a new one)
-- Submitted by clicking a button
+- Signed-in users
+  - Users can see
+    - Previous (currently set) name
+    - Inputted name (gonna be a new one)
+  - Submitted by clicking a button
