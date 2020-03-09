@@ -119,9 +119,13 @@
   - Can do
     - Fill the answer
       - Answer
-        - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
-      - Cancel
-        - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+    - Can submit by clicking a button
+      - All fields need to be validated
+      - Cannot click the button if there's anything invalid
+      - Going to loading state until finishing submission
+      - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
+    - Can cancel by clicking a button
+      - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing a comment
 
@@ -139,13 +143,13 @@
 # Creating a new comment to an answer
 
 - Only allowed for signed-in users
-- Users can see
-  - Inputted text-based body
-  - The user itself (it's gonna be who posts the comment)
-  - Which answer the user is going to create a comment
-- Users can submit by clicking a button
-  - The button will be loading state while submission
-  - The submitted comment will be seamlessly shown then
+  - Users can see
+    - Inputted text-based body
+    - The user itself (it's gonna be who posts the comment)
+    - Which answer the user is going to create a comment
+  - Users can submit by clicking a button
+    - The button will be loading state while submission
+    - The submitted comment will be seamlessly shown then
 
 # Putting a like or dislike to an answer
 
