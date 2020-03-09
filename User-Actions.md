@@ -20,7 +20,7 @@
 
 - The items are sorted by the date of submission in descending order
 - Any user
-  - Can see 10 items of the list (no pagination)
+  - Can see 10 items (no pagination)
     - Title
     - The hero's hand
     - The date of submission
@@ -35,7 +35,7 @@
 
 - The items are sorted by total number of likes on answers and comments
 - Any user
-  - Can see 10 items of the list (no pagination)
+  - Can see 10 items (no pagination)
     - Title
     - The hero's hand
     - The hero's position
