@@ -120,7 +120,7 @@
 - Signed-in users
   - Can see
     - Inputted text-based body
-    - The user itself (it's gonna be who posts the comment)
+    - The user itself (it's gonna be who posts the answer)
   - Submit by clicking a button
     - All fields need to be validated
     - Cannot click the button if there's anything invalid
