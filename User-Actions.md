@@ -93,12 +93,12 @@
     - Community cards at flop (Optional if the game finished up at preflop)
     - Community cards at turn (Optional if the game finished up before turn)
     - Community cards at river (Optional if the game finished up before river)
-- Can submit by clicking a button
+- Submit by clicking a button
   - All fields need to be validated
     - Cannot click the button if there's anything invalid
   - Going to loading state until finishing submission
     - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
-- Can cancel by clicking a button
+- Cancel by clicking a button
   - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing an answer
@@ -119,12 +119,12 @@
   - Can see
     - Inputted text-based body
     - The user itself (it's gonna be who posts the comment)
-  - Can submit by clicking a button
+  - Submit by clicking a button
     - All fields need to be validated
     - Cannot click the button if there's anything invalid
     - Going to loading state until finishing submission
     - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
-  - Can cancel by clicking a button
+  - Cancel by clicking a button
     - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
 
 # Seeing a comment
@@ -137,9 +137,10 @@
     - Number of likes
     - Number of dislikes
 - Signed-in user
-  - Can [create a new comment to the answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-a-new-comment-to-an-answer)
-  - Can [put a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
-  - Can [remove a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
+  - Can do
+    - Can [create a new comment to the answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-a-new-comment-to-an-answer)
+    - Can [put a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
+    - Can [remove a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
 
 # Signed-in users
 
@@ -148,7 +149,7 @@
     - Inputted text-based body
     - The user itself (it's gonna be who posts the comment)
     - Which answer the user is going to create a comment
-  - Users can submit by clicking a button
+  - Submit by clicking a button
     - The button will be loading state while submission
     - The submitted comment will be seamlessly shown then
 
@@ -157,7 +158,7 @@
 - Signed-in users
   - Allowed as long as the user doesn't have like or dislike on it
     - If the user has liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-answers) instead
-  - The user can see
+  - Can see
     - Which answer it's going to put a like or dislike
 
 # Putting a like or dislike to a comment
@@ -165,7 +166,7 @@
 - Signed-in users
   - Allowed as long as the user doesn't have like or dislike on it
     - If the user has liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-comments) instead
-  - The user can see
+  - Can see
     - Which comment it's going to put a like or dislike
 
 # Removing a like or dislike from an answer
@@ -187,7 +188,9 @@
 # Changing a user's name
 
 - Signed-in users
-  - Users can see
+  - Can see
     - Previous (currently set) name
     - Inputted name (gonna be a new one)
-  - Submitted by clicking a button
+  - Submit by clicking a button
+    - The button will be loading state while submission
+    - The submitted comment will be seamlessly shown then
