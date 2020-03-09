@@ -144,7 +144,7 @@
     - Can [put a like or dislike to it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-a-like-or-dislike-to-a-comment)
     - Can [remove a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-a-like-or-dislike-from-a-comment)
 
-# Signed-in users
+# Creating a new comment to an answer
 
 - Signed-in users
   - Can see
