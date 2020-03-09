@@ -20,7 +20,7 @@
 
 - The items are sorted by the date of submission in descending order
 - Any user
-  - Can see list
+  - Can see 10 items of the list (no-pagination)
     - Title
     - The hero's hand
     - The date of submission
@@ -30,13 +30,12 @@
   - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
 - Signed-out users
   - Can [sign up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in) to create a new post
-- 10 items to show (no-pagination)
 
 # Seeing a list of popular posts
 
 - The items are sorted by total number of likes on answers and comments
 - Any user
-  - Can see
+  - Can see 10 items of the list (no-pagination)
     - For each item:
       - Title
       - The hero's hand
@@ -53,7 +52,6 @@
   - Can do
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
     - Can [sign up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in) to create a new post
-- 10 items to show (no-pagination)
 
 # Seeing a post
 
