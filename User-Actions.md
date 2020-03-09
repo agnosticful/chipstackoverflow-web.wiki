@@ -20,7 +20,7 @@
 
 - The items are sorted by the date of submission in descending order
 - Any user
-  - Can see
+  - Can see list
     - Title
     - The hero's hand
     - The date of submission
@@ -52,8 +52,7 @@
 - Signed-out users
   - Can do
     - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
-    - Go to [Signing up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up)
-    - Go to [Signing in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in)
+    - Can [sign up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in) to create a new post
 - 10 items to show (no-pagination)
 
 # Seeing a post
