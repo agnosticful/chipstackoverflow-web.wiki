@@ -1,4 +1,4 @@
-# - [ ] Signing up
+# Signing up
 
 - with a Google account
 - A dialog window pops up after clicking sign-in buttons
