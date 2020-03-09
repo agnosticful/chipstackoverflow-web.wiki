@@ -44,12 +44,11 @@
     - Number of answers and comments
     - Number of likes
     - The date of the last answer, comment or post's submission ("last update")
+  - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 - Signed-in users
-  - Can go to [seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
   - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
 - Signed-out users
   - Can do
-    - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
     - Can [sign up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#signing-in) to create a new post
 
 # Seeing a post
