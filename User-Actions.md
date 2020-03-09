@@ -4,7 +4,7 @@
 - A dialog window pops up after clicking sign-in buttons
   - Sign-in buttons are loading state while the dialog window shows up
   - Call to action is "Sign up to do bla bla bla" ?
-- Seamlessly move to signed-in state
+- Seamlessly move to the signed-in state
 
 # Signing in
 
@@ -14,13 +14,13 @@
 # Signing out
 
 - by clicking a button
-- Seamlessly move to signed-out state
+- Seamlessly move to the signed-out state
 
 # Seeing a list of recent posts
 
 - The items are sorted by the date of submission in descending order
 - Any user
-  - Can see 10 items of the list (no-pagination)
+  - Can see 10 items of the list (no pagination)
     - Title
     - The hero's hand
     - The date of submission
@@ -79,7 +79,7 @@
     - Small blind size (in BB)
     - Big blind size
     - Anti size (in BB) (Optional)
-    - If it was cash game or tournament
+    - If it was a cash game or tournament
     - Which position the hero was
     - The hero's hand
     - Players' actions
@@ -105,22 +105,23 @@
 
 - Any user
   - Can see
-  - The answer
-  - Who answered it
-  - When it was answered
+    - The answer
+    - Who answered it
+    - When it was answered
 - Signed-in users
   - Can [create a new comment to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-comment-to-an-answer)
   - Can [put a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
+  - Can [remove a like or dislike from it](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#removing-a-like-or-dislike-from-an-answer)
 
 # Creating a new answer to a post
 
 - Signed-in users
   - Can do
     - Fill the answer
-    - Answer
-      - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
-    - Cancel
-      - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+      - Answer
+        - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+      - Cancel
+        - Back to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 
 # Seeing a comment
 
@@ -150,7 +151,7 @@
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
-  - If the user have liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/_edit#removing-like-or-dislike-from-answers) instead
+  - If the user has liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-answers) instead
 - The user can see
   - Which answer it's going to put a like or dislike
 
@@ -158,7 +159,7 @@
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
-  - If the user have liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-comments) instead
+  - If the user has liked or disliked, this action is gonna be [removing a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#removing-like-or-dislike-from-comments) instead
 - The user can see
   - Which comment it's going to put a like or dislike
 
@@ -174,14 +175,14 @@
 
 - Only allowed for signed-in users
 - Allowed as long as the user doesn't have like or dislike on it
-  - If the user have liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-comments) instead
+  - If the user has liked or disliked, this action is gonna be [putting a like or dislike](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#putting-like-or-dislike-to-comments) instead
 - The user can see
   - Which comment it's going to remove a like or dislike
 
-# Changing user's name
+# Changing a user's name
 
 - Only allowed for signed-in users
 - Users can see
   - Previous (currently set) name
-  - Inputted name (gonna be new one)
+  - Inputted name (gonna be a new one)
 - Submitted by clicking a button
