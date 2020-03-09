@@ -63,7 +63,7 @@
     - [Answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#seeing-answers)
 - Signed-in users
   - If the user isn't who posted
-    - Can [create new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
+    - Can [create new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-answer-to-a-post)
 - Signed-out users
   - Can [sign up](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up) or [in](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#signing-up) to [create new answers](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions/#creating-new-answers-to-posts)
 
