@@ -108,6 +108,8 @@
     - The answer
     - Who answered it
     - When it was answered
+    - Number of likes
+    - Number of dislikes
 - Signed-in users
   - Can [create a new comment to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-comment-to-an-answer)
   - Can [put a like or dislike to an answer](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#putting-a-like-or-dislike-to-an-answer)
@@ -132,8 +134,8 @@
 - Any user
   - Can see
     - The text-based body
-    - Who posted it
-    - When it's posted
+    - Who commented it
+    - When it's commented
     - Number of likes
     - Number of dislikes
 - Signed-in user
