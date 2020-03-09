@@ -35,16 +35,15 @@
 
 - The items are sorted by total number of likes on answers and comments
 - Any user
-  - Can see 10 items of the list (no-pagination)
-    - For each item:
-      - Title
-      - The hero's hand
-      - The hero's position
-      - Total pot size
-      - Which street the game ended (preflop, flop, turn, river or showdown)
-      - Number of answers and comments
-      - Number of likes
-      - The date of last answer, comment or post's submission ("last update")
+  - Can see 10 items of the list (no pagination)
+    - Title
+    - The hero's hand
+    - The hero's position
+    - Total pot size
+    - Which street the game ended (preflop, flop, turn, river or showdown)
+    - Number of answers and comments
+    - Number of likes
+    - The date of the last answer, comment or post's submission ("last update")
 - Signed-in users
   - Can go to [seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
   - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
