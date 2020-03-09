@@ -33,7 +33,7 @@
 
 # Seeing a list of popular posts
 
-- The items are sorted by total number of likes on answers and comments
+- The items are sorted by the total number of likes on answers and comments
 - Any user
   - Can see 10 items (no pagination)
     - Title
@@ -44,7 +44,7 @@
     - Number of answers and comments
     - Number of likes
     - The date of the last answer, comment or post's submission ("last update")
-  - Go to [Seeing a post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
+  - Can [pick one to see detail](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post)
 - Signed-in users
   - Can [create a new post](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#creating-a-new-post)
 - Signed-out users
