@@ -92,6 +92,9 @@
     - Community cards at flop (Optional if the game finished up at preflop)
     - Community cards at turn (Optional if the game finished up before turn)
     - Community cards at river (Optional if the game finished up before river)
+- Review by clicking a button
+  - All fields in the situation need to be validated
+    - Show Situation image.
 - Submit by clicking a button
   - All fields need to be validated
     - Cannot click the button if there's anything invalid
