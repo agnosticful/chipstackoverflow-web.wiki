@@ -129,7 +129,7 @@
     - Going to loading state until finishing submission
     - [Going to the post itself](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-post) then
   - Cancel by clicking a button
-    - Going back to [seeing a list of posts](https://github.com/agnosticful/chipstackoverflow-web/wiki/User-Actions#seeing-a-list-of-posts)
+    - Going back to the screen user came from
 
 # Seeing a comment
 
